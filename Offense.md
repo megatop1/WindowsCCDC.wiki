@@ -1,1 +1,1 @@
-- [Empire](Empire Tutorials)
+- [Tutorials](tutorials)
